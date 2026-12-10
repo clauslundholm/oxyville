@@ -109,7 +109,7 @@ export default function AboutPage() {
 
           <Reveal delay={120} className="space-y-12 lg:pt-2">
             <Portrait
-              src="https://oxyville.net/wp-content/uploads/2025/05/JM-Jarre-%C2%A9F_Rousseau_EDDA.webp"
+              src="/JM-Jarre-%C2%A9F_Rousseau_EDDA.webp"
               alt="Portrait of Jean-Michel Jarre, creator of Oxyville"
               caption="© F. Rousseau / EDDA"
             />
